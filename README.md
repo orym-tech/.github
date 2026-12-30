@@ -8,3 +8,14 @@ Public face and shared defaults of the [Orym](https://github.com/orym-tech) orga
 | `profile/assets/` | Images used by that page. |
 
 This repository is public, unlike the others: it must not contain anything internal.
+
+## Working on it
+
+With [mise](https://mise.jdx.dev) installed:
+
+```sh
+mise trust && mise install
+mise run check   # everything CI requires
+```
+
+Changes reach `main` through a pull request, and the organization's home shows them once merged.

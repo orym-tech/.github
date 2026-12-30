@@ -1,0 +1,24 @@
+[tools]
+actionlint = "1.7"
+gitleaks = "8"
+lychee = "0.23"
+# actionlint runs it on the scripts of the workflows.
+shellcheck = "0.11"
+
+[tasks.check]
+description = "Run everything CI requires"
+depends = ["check:*"]
+
+# Offline: only files of the repository are checked. Ko-fi and LinkedIn refuse automated requests, and a site that is
+# down must not block a pull request.
+[tasks."check:links"]
+description = "Check that the images and files the pages refer to exist"
+run = "lychee --offline --no-progress README.md profile/README.md"
+
+[tasks."check:secrets"]
+description = "Look for secrets in the whole Git history"
+run = "gitleaks git --redact --no-banner"
+
+[tasks."check:workflows"]
+description = "Lint the GitHub Actions workflows"
+run = "actionlint"
