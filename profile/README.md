@@ -93,6 +93,18 @@ A game about time loops and a family calendar have more in common than it seems:
 - **Infrastructure as code** - deployments are described in Git, secrets are encrypted, and metrics and logs tell us how things are going.
 - **Written decisions** - structural choices are recorded with their reasons, for whoever comes next.
 
+## Our toolbox
+
+We pick the tool that fits the project, and we enjoy learning a new one when it is the right call.
+
+| Domain | What we use |
+|---|---|
+| **Web** | <img src="assets/tech/typescript.svg" alt="TypeScript" height="30"> <img src="assets/tech/vue.svg" alt="Vue" height="30"> <img src="assets/tech/svelte.svg" alt="Svelte" height="30"> <img src="assets/tech/tailwind-css.svg" alt="Tailwind CSS" height="30"> <img src="assets/tech/vite.svg" alt="Vite" height="30"> |
+| **Games** | <img src="assets/tech/unity.svg" alt="Unity" height="30"> <img src="assets/tech/csharp.svg" alt="C# / .NET" height="30"> <img src="assets/tech/godot.svg" alt="Godot" height="30"> <img src="assets/tech/rust.svg" alt="Rust" height="30"> <img src="assets/tech/phaser.svg" alt="Phaser" height="30"> <img src="assets/tech/pixijs.svg" alt="PixiJS" height="30"> |
+| **Mobile** | <img src="assets/tech/flutter.svg" alt="Flutter" height="30"> <img src="assets/tech/capacitor.svg" alt="Capacitor" height="30"> |
+| **Backend** | <img src="assets/tech/kotlin.svg" alt="Kotlin" height="30"> <img src="assets/tech/spring-boot.svg" alt="Spring Boot" height="30"> <img src="assets/tech/nodejs.svg" alt="Node.js" height="30"> <img src="assets/tech/fastify.svg" alt="Fastify" height="30"> <img src="assets/tech/python.svg" alt="Python" height="30"> <img src="assets/tech/fastapi.svg" alt="FastAPI" height="30"> <img src="assets/tech/postgresql.svg" alt="PostgreSQL" height="30"> |
+| **Platform** | <img src="assets/tech/kubernetes.svg" alt="Kubernetes" height="30"> <img src="assets/tech/helm.svg" alt="Helm" height="30"> <img src="assets/tech/docker.svg" alt="Docker" height="30"> <img src="assets/tech/github-actions.svg" alt="GitHub Actions" height="30"> <img src="assets/tech/traefik.svg" alt="Traefik" height="30"> <img src="assets/tech/cloudflare.svg" alt="Cloudflare" height="30"> <img src="assets/tech/keycloak.svg" alt="Keycloak" height="30"> <img src="assets/tech/grafana.svg" alt="Grafana" height="30"> |
+
 ## Join the adventure
 
 **[Come and say hello on orym.fr](https://orym.fr/#contact)** if you would like to:
