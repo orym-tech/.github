@@ -29,7 +29,7 @@ Code is one of the few materials with almost no limits, and we like to explore a
 </td></tr>
 <tr><td>
 
-### 🌀 Afterglow
+### Afterglow
 
 **A temporal puzzle game where dying is a strategy.** Every time you die, a new run begins and all your past runs replay beside you: solid, helpful, and deadly to touch. Hold a door open for your future self, then stack the timelines until one of you reaches the portal.
 
@@ -46,7 +46,7 @@ Code is one of the few materials with almost no limits, and we like to explore a
 </td></tr>
 <tr><td>
 
-### 🦎 Griboules
+### Griboules
 
 **Your paper drawings, alive in a vivarium.** Draw a creature, cut out its pieces, photograph them and rig them with a finger. It then wanders about, meets its neighbours, eats, plays and falls asleep. Nothing is redrawn on screen: what comes alive is your own pencil line. Share a code, and your creature can move into a friend's vivarium.
 
@@ -61,7 +61,7 @@ Code is one of the few materials with almost no limits, and we like to explore a
 </td></tr>
 <tr><td>
 
-### 🏡 Howse
+### Howse
 
 **Household chores, shared fairly and with a bit of fun.** A family calendar for recurring tasks, points for what each member gets done, and shared lists that stay in sync on every phone.
 
@@ -69,6 +69,29 @@ Code is one of the few materials with almost no limits, and we like to explore a
 
 </td></tr>
 </table>
+
+## How we build
+
+A game about time loops and a family calendar have more in common than it seems: both deserve code that is a pleasure to come back to. These are the practices we hold ourselves to, in proportion to what each project needs.
+
+**Design**
+
+- **Domain-driven design** - code speaks the language of its subject, and the rules live with the data they protect.
+- **Clean and hexagonal architecture** - the domain depends on nothing. Frameworks, databases and screens plug in around it, and can be replaced.
+- **Clean code** - names that reveal intent, small pieces, and no abstraction before it is needed.
+
+**Quality**
+
+- **Test-driven development** - tests come before or with the code, in Given/When/Then form, and describe behaviour rather than implementation.
+- **Tests against the real thing** - adapters are tested with real databases in containers, and key journeys in a real browser.
+- **Architecture under test** - dependency rules are checked automatically, so that a boundary is more than a drawing.
+
+**Delivery**
+
+- **Trunk-based development** - short-lived branches, small pull requests, and continuous integration on each of them.
+- **Automated releases** - Conventional Commits and Semantic Versioning produce the versions and the changelogs.
+- **Infrastructure as code** - deployments are described in Git, secrets are encrypted, and metrics and logs tell us how things are going.
+- **Written decisions** - structural choices are recorded with their reasons, for whoever comes next.
 
 ## Join the adventure
 
